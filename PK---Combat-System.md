@@ -1,7 +1,3 @@
-# Project Kata - Combat System
-
-<br>
-
 ## Contents
 
  - Attack
