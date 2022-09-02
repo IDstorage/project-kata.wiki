@@ -1,5 +1,5 @@
 기존 Trail Casting이 가진 문제들을 해결하기 위해 제작
- 1. [이슈 #8](https://github.com/IDstorage/project-kata/issues/9#issuecomment-1231366850)
+ 1. [이슈 #9](https://github.com/IDstorage/project-kata/issues/9#issuecomment-1231366850)
  2. FPS에 따라 인식하는 trail이 달라져서 낮은 프레임의 경우 충돌이 무시될 수도 있다.
 
 <br>
